@@ -35,7 +35,7 @@ export function InternshipApplyModal({ offer, isOpen, onClose }: InternshipApply
   if (!offer) return null;
 
   const whatsappMessage = encodeURIComponent(
-    `Hi NV Technology, I want to apply for the "${offer.title}" (${offer.duration} - ${offer.price}). Please share the enrollment procedure.`
+    `Hi NV Technolabs LLP, I want to apply for the "${offer.title}" (${offer.duration} - ${offer.price}). Please share the enrollment procedure.`
   );
   const whatsappUrl = `https://wa.me/919537412245?text=${whatsappMessage}`;
 

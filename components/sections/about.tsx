@@ -41,7 +41,7 @@ export function About() {
         <Reveal delay={0.1} className="lg:pt-6">
           <div className="relative overflow-hidden rounded-3xl border bg-card p-6 shadow-card sm:p-8">
             <div className="bg-brand-gradient absolute inset-x-0 top-0 h-1" aria-hidden />
-            <h3 className="text-xl font-bold">Why choose NV Technology</h3>
+            <h3 className="text-xl font-bold">Why choose NV Technolabs LLP</h3>
             <p className="mt-2 text-sm text-muted-foreground">
               One partner for building your product and growing the team behind it.
             </p>

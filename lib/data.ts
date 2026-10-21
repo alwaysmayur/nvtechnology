@@ -151,11 +151,11 @@ export type FooterGroup = { title: string; links: NavLink[] };
    NOTE: Contact details below are PLACEHOLDERS — replace before launch.
 =================================================================== */
 export const siteConfig = {
-  name: "NV Technology",
-  shortName: "NV Technology",
+  name: "NV Technolabs LLP",
+  shortName: "NV Technolabs LLP",
   tagline: "Build. Innovate. Grow.",
   description:
-    "NV Technology delivers web, mobile and custom software solutions for growing businesses, and builds industry-ready talent through hands-on internships and technical training.",
+    "NV Technolabs LLP delivers web, mobile and custom software solutions for growing businesses, and builds industry-ready talent through hands-on internships and technical training.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   foundedYear: 2019,
   email: "nvtechnology1711@gmail.com",
@@ -238,9 +238,9 @@ export const about = {
   eyebrow: "About us",
   title: "A product studio and a talent forge — under one roof",
   description:
-    "NV Technology started with a simple belief: the best way to build great software is with people who never stop learning.",
+    "NV Technolabs LLP started with a simple belief: the best way to build great software is with people who never stop learning.",
   story: [
-    "Founded in 2019 by a small team of engineers, NV Technology began by building websites and internal tools for local businesses. As our client list grew, so did a recurring problem — finding developers who could contribute from day one.",
+    "Founded in 2019 by a small team of engineers, NV Technolabs LLP began by building websites and internal tools for local businesses. As our client list grew, so did a recurring problem — finding developers who could contribute from day one.",
     "So we opened our doors to learners. Today our delivery team and our training wing work side by side: students intern on real client projects under senior engineers, and clients benefit from a team that keeps pace with modern technology.",
   ],
   mission: {
@@ -1198,7 +1198,7 @@ export const testimonials: Testimonial[] = [
     role: "Founder, ShopNest",
     type: "Client",
     quote:
-      "NV Technology rebuilt our store on Next.js and our conversion rate jumped by 38% in two months. Weekly demos kept us in the loop the entire time.",
+      "NV Technolabs LLP rebuilt our store on Next.js and our conversion rate jumped by 38% in two months. Weekly demos kept us in the loop the entire time.",
     rating: 5,
   },
   {
@@ -1275,7 +1275,7 @@ export const faqs: Faq[] = [
   {
     question: "Do you provide placement assistance?",
     answer:
-      "Our 6-month career track includes resume reviews, mock interviews and referrals to our hiring partners. Outstanding interns are also considered for full-time roles at NV Technology.",
+      "Our 6-month career track includes resume reviews, mock interviews and referrals to our hiring partners. Outstanding interns are also considered for full-time roles at NV Technolabs LLP.",
   },
 ];
 
@@ -1368,7 +1368,7 @@ export const pageMeta = {
   contact: {
     title: "Contact",
     description:
-      "Get a quote for your software project or ask about internships and training at NV Technology.",
+      "Get a quote for your software project or ask about internships and training at NV Technolabs LLP.",
   },
   projects: {
     title: "Projects",

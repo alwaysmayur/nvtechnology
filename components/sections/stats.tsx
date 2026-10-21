@@ -7,7 +7,7 @@ export function Stats() {
   return (
     <section aria-labelledby="stats-heading" className="relative py-6">
       <h2 id="stats-heading" className="sr-only">
-        NV Technology in numbers
+        NV Technolabs LLP in numbers
       </h2>
       <Container>
         <Reveal>

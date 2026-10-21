@@ -13,7 +13,7 @@ const muted = "text-slate-500";
 
 const lines: Token[][] = [
   [{ text: "// forge.config.ts", className: muted }],
-  [{ text: "import ", className: kw }, { text: "{ build, innovate, grow } " }, { text: "from ", className: kw }, { text: '"@nvtechnology/core"', className: str }],
+  [{ text: "import ", className: kw }, { text: "{ build, innovate, grow } " }, { text: "from ", className: kw }, { text: '"@nvtechnolabs/core"', className: str }],
   [],
   [{ text: "export default ", className: kw }, { text: "async function ", className: kw }, { text: "launch", className: fn }, { text: "() {" }],
   [{ text: "  const ", className: kw }, { text: "product = " }, { text: "await ", className: kw }, { text: "build", className: fn }, { text: "({" }],
@@ -40,7 +40,7 @@ export function CodeWindow() {
         transition={{ duration: 0.8, ease: [0.2, 0.7, 0.2, 1] }}
         className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1220]/95 shadow-glow ring-1 ring-black/5 backdrop-blur"
         role="img"
-        aria-label="Code editor showing a NV Technology launch script that builds, innovates and grows a product"
+        aria-label="Code editor showing a NV Technolabs LLP launch script that builds, innovates and grows a product"
       >
         <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
           <span className="size-3 rounded-full bg-[#ff5f57]" />

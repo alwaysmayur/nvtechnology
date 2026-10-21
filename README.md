@@ -1,4 +1,4 @@
-# NV Technology — Website
+# NV Technolabs LLP — Website
 
 **Build. Innovate. Grow.** Marketing site for a software development and technical training company.
 

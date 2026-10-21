@@ -19,7 +19,7 @@ export function SourceCodeModal({ project, isOpen, onClose }: SourceCodeModalPro
   if (!project) return null;
 
   const whatsappMessage = encodeURIComponent(
-    `Hi NV Technology, I want to get the complete source code for "${project.title}" (${project.price}). Please provide the next steps.`
+    `Hi NV Technolabs LLP, I want to get the complete source code for "${project.title}" (${project.price}). Please provide the next steps.`
   );
   const whatsappUrl = `https://wa.me/919537412245?text=${whatsappMessage}`;
 
@@ -143,7 +143,7 @@ export function SourceCodeModal({ project, isOpen, onClose }: SourceCodeModalPro
                     href={`mailto:${siteConfig.email}?subject=${encodeURIComponent(
                       `Source Code Inquiry: ${project.title}`
                     )}&body=${encodeURIComponent(
-                      `Hi NV Technology,\n\nI want to get the source code for ${project.title} (${project.price}).\n\nPlease let me know how to proceed.\n\nThanks!`
+                      `Hi NV Technolabs LLP,\n\nI want to get the source code for ${project.title} (${project.price}).\n\nPlease let me know how to proceed.\n\nThanks!`
                     )}`}
                   >
                     <Mail className="size-3.5" />

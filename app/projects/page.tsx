@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Explore practical MERN stack and software projects built around modern technologies. Watch video demos, check features, and get source code packages.",
   alternates: { canonical: "/projects" },
   openGraph: {
-    title: "Featured Development Projects | NV Technology",
+    title: "Featured Development Projects | NV Technolabs LLP",
     description:
       "Explore practical MERN stack and software projects built around modern technologies. Watch video demos, check features, and get source code packages.",
     url: "/projects",

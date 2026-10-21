@@ -43,7 +43,7 @@ export async function submitContact(input: unknown): Promise<ActionResult> {
 
   try {
     const { error } = await resend.emails.send({
-      from: process.env.CONTACT_FROM_EMAIL ?? "NV Technology Website <onboarding@resend.dev>",
+      from: process.env.CONTACT_FROM_EMAIL ?? "NV Technolabs LLP Website <onboarding@resend.dev>",
       to: process.env.CONTACT_TO_EMAIL ?? siteConfig.email,
       replyTo: data.email,
       subject: `New ${data.interest} enquiry from ${data.name}`,

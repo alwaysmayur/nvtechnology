@@ -22,7 +22,7 @@ export function InternshipDetailView({ offer }: { offer: InternshipOffer }) {
   const [activeFaq, setActiveFaq] = React.useState<number | null>(0);
 
   const whatsappMessage = encodeURIComponent(
-    `Hi NV Technology, I am interested in applying for the "${offer.title}" (${offer.duration} - ${offer.price}).`
+    `Hi NV Technolabs LLP, I am interested in applying for the "${offer.title}" (${offer.duration} - ${offer.price}).`
   );
   const talkToTeamUrl = `https://wa.me/919537412245?text=${whatsappMessage}`;
 

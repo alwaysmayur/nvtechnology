@@ -158,7 +158,7 @@ export function Internships({ full = false }: InternshipsProps) {
       {full && (
         <div className="mt-20 max-w-5xl mx-auto rounded-3xl border bg-muted/20 p-8 sm:p-10">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <h3 className="text-2xl font-bold text-foreground">Why Intern at NV Technology?</h3>
+            <h3 className="text-2xl font-bold text-foreground">Why Intern at NV Technolabs LLP?</h3>
             <p className="mt-2 text-sm text-muted-foreground">
               We bridge the gap between classroom theory and real software delivery.
             </p>

@@ -15,7 +15,7 @@ export function Logo({ className, onClick }: { className?: string; onClick?: () 
         <CodeXml className="size-5" strokeWidth={2.5} aria-hidden />
       </span>
       <span className="font-display text-lg font-bold tracking-tight text-foreground">
-        NV<span className="text-brand">Technology</span>
+        NV <span className="text-brand">Technolabs</span>
       </span>
     </Link>
   );

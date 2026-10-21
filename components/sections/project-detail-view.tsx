@@ -31,7 +31,7 @@ export function ProjectDetailView({ project }: { project: Project }) {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hi NV Technology, I am looking at "${project.title}" (${project.price}) and would like to talk with the team.`
+    `Hi NV Technolabs LLP, I am looking at "${project.title}" (${project.price}) and would like to talk with the team.`
   );
   const talkToTeamUrl = `https://wa.me/919537412245?text=${whatsappMessage}`;
 
