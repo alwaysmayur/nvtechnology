@@ -29,11 +29,15 @@ export function Footer() {
                   {siteConfig.phone}
                 </a>
               </li>
-              <li>
-                <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2.5 transition-colors hover:text-foreground">
-                  <Mail className="size-4 shrink-0 text-brand" aria-hidden />
-                  {siteConfig.email}
-                </a>
+              <li className="flex items-start gap-2.5">
+                <Mail className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
+                <div className="flex flex-col gap-1">
+                  {siteConfig.emails.map((email) => (
+                    <a key={email} href={`mailto:${email}`} className="transition-colors hover:text-foreground">
+                      {email}
+                    </a>
+                  ))}
+                </div>
               </li>
             </ul>
           </div>

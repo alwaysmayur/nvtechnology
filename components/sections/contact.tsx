@@ -33,7 +33,7 @@ export function Contact({ defaultInterest, showHeading = true }: ContactProps) {
 
         <div className="flex flex-col gap-4">
           <ul className="grid gap-4 sm:grid-cols-2">
-            {contactInfo.map(({ label, value, href, icon: Icon }, i) => (
+            {contactInfo.map(({ label, value, href, items, icon: Icon }, i) => (
               <li key={label}>
                 <Reveal delay={i * 0.06} className="h-full">
                   <div className="flex h-full flex-col gap-3 rounded-2xl border bg-card p-5 shadow-soft">
@@ -41,7 +41,25 @@ export function Contact({ defaultInterest, showHeading = true }: ContactProps) {
                       <Icon className="size-5" aria-hidden />
                     </span>
                     <p className="text-sm font-semibold">{label}</p>
-                    {href ? (
+                    {items ? (
+                      <div className="flex flex-col gap-1">
+                        {items.map((item) =>
+                          item.href ? (
+                            <a
+                              key={item.value}
+                              href={item.href}
+                              className="text-sm break-all text-muted-foreground transition-colors hover:text-brand"
+                            >
+                              {item.value}
+                            </a>
+                          ) : (
+                            <p key={item.value} className="text-sm text-muted-foreground">
+                              {item.value}
+                            </p>
+                          ),
+                        )}
+                      </div>
+                    ) : href ? (
                       <a href={href} className="text-sm break-words text-muted-foreground transition-colors hover:text-brand">
                         {value}
                       </a>

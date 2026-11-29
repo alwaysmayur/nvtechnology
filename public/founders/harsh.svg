@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg-harsh" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bg-harsh)" />
+  <circle cx="200" cy="155" r="58" fill="white" fill-opacity="0.18" />
+  <path d="M98 340C98 283.667 143.667 238 200 238C256.333 238 302 283.667 302 340" fill="white" fill-opacity="0.18" />
+  <text x="200" y="176" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700">H</text>
+</svg>

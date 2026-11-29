@@ -5,6 +5,7 @@ import { About } from "@/components/sections/about";
 import { Services } from "@/components/sections/services";
 
 // Below-the-fold sections are split into separate chunks so the hero ships less JS.
+const Founders = dynamic(() => import("@/components/sections/founders").then((m) => m.Founders));
 const Internships = dynamic(() => import("@/components/sections/internships").then((m) => m.Internships));
 const Training = dynamic(() => import("@/components/sections/training").then((m) => m.Training));
 const Process = dynamic(() => import("@/components/sections/process").then((m) => m.Process));
@@ -21,6 +22,7 @@ export default function HomePage() {
       <Hero />
       <TechMarquee />
       <About />
+      <Founders />
       <Services />
       <Internships />
       <Training limit={3} />

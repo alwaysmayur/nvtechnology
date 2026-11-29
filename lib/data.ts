@@ -142,7 +142,21 @@ export type Testimonial = {
   rating: number;
 };
 export type Faq = { question: string; answer: string };
-export type ContactInfo = { label: string; value: string; href?: string; icon: LucideIcon };
+export type ContactInfo = {
+  label: string;
+  value?: string;
+  href?: string;
+  items?: readonly { value: string; href?: string }[];
+  icon: LucideIcon;
+};
+export type Founder = {
+  name: string;
+  role: string;
+  bio: string;
+  email: string;
+  image: string;
+  imageClassName?: string;
+};
 export type Social = { label: string; href: string; icon: IconType };
 export type FooterGroup = { title: string; links: NavLink[] };
 
@@ -159,13 +173,16 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   foundedYear: 2019,
   email: "nvtechnology1711@gmail.com",
+  emails: [
+    "harsh.nvtechnolabs@gmail.com",
+  ],
   phone: "+91 9537412245",
   phoneHref: "tel:+919537412245",
   whatsappHref: "https://wa.me/919537412245",
   youtubeUrl: "https://youtube.com/@harshpathaknv",
-  address: "Ahmedabad, Gujarat, India",
+  address: "21/Ghanshyamnagar, Ranip Ahmedabad - 382480",
   hours: "Mon – Sat, 10:00 AM – 7:00 PM",
-  mapEmbedUrl: "https://www.google.com/maps?q=Ahmedabad+Gujarat+India&output=embed",
+  mapEmbedUrl: "https://www.google.com/maps?q=21+Ghanshyamnagar+Ranip+Ahmedabad+382480&output=embed",
   keywords: [
     "software development company",
     "web development",
@@ -264,6 +281,35 @@ export const about = {
     "Verified certificates and letters of recommendation",
   ],
 };
+
+/* ==================================================================
+   Founders
+=================================================================== */
+export const foundersIntro = {
+  eyebrow: "Leadership",
+  title: "Meet the founders",
+  description:
+    "The engineers behind NV Technolabs LLP — building reliable software for clients and mentoring the next generation of developers.",
+};
+
+export const founders: Founder[] = [
+  {
+    name: "Harsh Pathak",
+    role: "Co-Founder",
+    bio: "",
+    email: "harsh.nvtechnolabs@gmail.com",
+    image: "/founders/harsh.jpg",
+    imageClassName: "object-top",
+  },
+  {
+    name: "Mayur Parmar",
+    role: "Co-Founder",
+    bio: "",
+    email: "mayur.nvtechnolabs@gmail.com",
+    image: "/founders/mayur.jpeg",
+    imageClassName: "object-[50%_25%]",
+  },
+];
 
 /* ==================================================================
    Services
@@ -378,7 +424,7 @@ export const internshipFaqs = [
   {
     question: "How can I contact the team?",
     answer:
-      "Reach out directly via WhatsApp (+91 9537412245), call +91 9537412245, or email nvtechnology1711@gmail.com.",
+      "Reach out directly via WhatsApp (+91 9537412245), call +91 9537412245, or email nvtechnology1711@gmail.com, harsh.nvtechnolabs@gmail.com, or mayur.nvtechnolabs@gmail.com.",
   },
 ];
 
@@ -453,8 +499,8 @@ export const internshipOffers: InternshipOffer[] = [
     badge: "MOST POPULAR",
     category: "Internship",
     duration: "3 Months",
-    price: "₹4000",
-    priceNumeric: 4000,
+    price: "₹5400",
+    priceNumeric: 5400,
     popular: true,
     shortDescription:
       "Work through a structured development experience focused on real-world projects, modern technologies and professional engineering workflows.",
@@ -1303,7 +1349,11 @@ export const contactIntro = {
 export const contactInfo: ContactInfo[] = [
   { label: "Visit us", value: siteConfig.address, icon: MapPin },
   { label: "Call us", value: siteConfig.phone, href: siteConfig.phoneHref, icon: Phone },
-  { label: "Email us", value: siteConfig.email, href: `mailto:${siteConfig.email}`, icon: Mail },
+  {
+    label: "Email us",
+    items: siteConfig.emails.map((email) => ({ value: email, href: `mailto:${email}` })),
+    icon: Mail,
+  },
   { label: "Working hours", value: siteConfig.hours, icon: Clock },
 ];
 
