@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const interestOptions = ["Service", "Internship", "Training"] as const;
+export const interestOptions = ["Service", "Internship & Training"] as const;
 export type Interest = (typeof interestOptions)[number];
 
 export const contactSchema = z.object({

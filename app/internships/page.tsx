@@ -44,7 +44,7 @@ export default function InternshipsPage() {
         variant="muted"
       />
       <div id="apply" className="scroll-mt-24 pt-20 sm:pt-24">
-        <Contact defaultInterest="Internship" showHeading={false} />
+        <Contact defaultInterest="Internship & Training" showHeading={false} />
       </div>
       <Faq />
     </>

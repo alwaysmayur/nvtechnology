@@ -172,7 +172,7 @@ export const siteConfig = {
     "NV Technolabs LLP delivers web, mobile and custom software solutions for growing businesses, and builds industry-ready talent through hands-on internships and technical training.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   foundedYear: 2019,
-  email: "nvtechnology1711@gmail.com",
+  email: "harsh.nvtechnolabs@gmail.com",
   emails: [
     "harsh.nvtechnolabs@gmail.com",
   ],
@@ -1358,9 +1358,8 @@ export const contactInfo: ContactInfo[] = [
 ];
 
 export const interestLabels: Record<Interest, string> = {
-  Service: "Software development service",
-  Internship: "Internship program",
-  Training: "Training program",
+  Service: "Software Development Service",
+  "Internship & Training": "Internship or Training Program",
 };
 
 /* ==================================================================

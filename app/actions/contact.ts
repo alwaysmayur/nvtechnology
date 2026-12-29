@@ -1,15 +1,23 @@
 "use server";
 
-import { Resend } from "resend";
+import nodemailer from "nodemailer";
 import { contactSchema, newsletterSchema, type ActionResult } from "@/lib/validations";
 import { siteConfig } from "@/lib/data";
 
 const escapeHtml = (value: string) =>
   value.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
-function getResend() {
-  const key = process.env.RESEND_API_KEY;
-  return key ? new Resend(key) : null;
+const RECIPIENT_EMAIL = "harsh.nvtechnolabs@gmail.com";
+
+function getTransporter() {
+  const user = process.env.SMTP_USER || RECIPIENT_EMAIL;
+  const pass = process.env.SMTP_PASS?.replace(/\s+/g, "");
+  if (!pass) return null;
+
+  return nodemailer.createTransport({
+    service: "gmail",
+    auth: { user, pass },
+  });
 }
 
 export async function submitContact(input: unknown): Promise<ActionResult> {
@@ -30,21 +38,23 @@ export async function submitContact(input: unknown): Promise<ActionResult> {
     return { success: true, message: "Thanks! We'll be in touch shortly." };
   }
 
-  const resend = getResend();
+  const transporter = getTransporter();
 
-  if (!resend) {
-    // Email sending is stubbed until RESEND_API_KEY is configured.
-    console.info("[contact] New enquiry (RESEND_API_KEY not set — email not sent):", data);
+  if (!transporter) {
+    console.info("[contact] New enquiry (SMTP_PASS not set — email not sent):", data);
     return {
       success: true,
       message: "Thanks for reaching out! Our team will get back to you within one business day.",
     };
   }
 
+  const fromUser = process.env.SMTP_USER || RECIPIENT_EMAIL;
+  const toEmail = process.env.CONTACT_TO_EMAIL || RECIPIENT_EMAIL;
+
   try {
-    const { error } = await resend.emails.send({
-      from: process.env.CONTACT_FROM_EMAIL ?? "NV Technolabs LLP Website <onboarding@resend.dev>",
-      to: process.env.CONTACT_TO_EMAIL ?? siteConfig.email,
+    await transporter.sendMail({
+      from: `"NV Technolabs LLP Website" <${fromUser}>`,
+      to: toEmail,
       replyTo: data.email,
       subject: `New ${data.interest} enquiry from ${data.name}`,
       html: `
@@ -57,8 +67,6 @@ export async function submitContact(input: unknown): Promise<ActionResult> {
         <p>${escapeHtml(data.message).replace(/\n/g, "<br />")}</p>
       `,
     });
-
-    if (error) throw new Error(error.message);
 
     return {
       success: true,
